@@ -10,5 +10,5 @@ def test_add_task():
 def test_multiple_tasks():
     add_task("learn ci")
     add_task("learn devops")
-    assert "learn ci" in tasks
-    assert "learn devops" in tasks
+    assert "learn ci" in get_tasks()
+    assert "learn devops" in get_tasks()
